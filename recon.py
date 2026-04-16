@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2025-2026 Fran Rudes (@Erothan-11)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """
 Recon Tool - Automated Reconnaissance & Enumeration
 Author: Fran Rudes (@Erothan-11)
